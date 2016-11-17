@@ -8,6 +8,6 @@ The project is structured as follows :
 
 - A `src_handbook` folder containing a directory for each ruleset seen as a submodule.
 
-- A 'Text' folder including texts for introduction, glossary and some release info
+- A `Text` folder including texts for introduction, glossary and some release info
 
-- A 'Scripts' folder including the different Ant scripts called from the `build.xml` one
+- A `Scripts` folder including the different Ant scripts called from the `build.xml` one
