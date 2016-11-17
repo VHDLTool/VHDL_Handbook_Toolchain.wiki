@@ -18,6 +18,15 @@
 
 3- After this step the tools shall be installed
 
+3-1- Saxon installation
+
+3-2- Fop installation
+
+3-3- Docbbok installation
+
+4- Now, we need to put the handbook sources on the project
 
 
-Before running the application, you may need to [customize](customize) it
+
+
+_Before running the application, you may need to [customize](customization) it_
