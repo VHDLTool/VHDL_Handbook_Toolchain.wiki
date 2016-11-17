@@ -4,4 +4,5 @@ This toolchain is used for xml rules file conversion into PDF file including ima
 
 * What are requested [Dependencies](dependencies)
 * How to [Install](installation) the toolchain
+* [Customizations](customization)
 * Toolchain [Project structure](structure)
