@@ -1,1 +1,34 @@
 The customizations are done with `ant.properties.xml` file
+
+### Post installation customization
+
+following lines from the end of `ant.properties.xml` file may need to be updated after installation:
+
+ 	<!-- docbook stylesheet -->
+	<property name="docbook.xsl.dir" value="${folder.stylesheet}/docbook" />
+	<property name="fo.stylesheet" value="${docbook.xsl.dir}/fo/docbook.xsl" /> <!-- FO stylesheet for docbook -->
+
+	<!-- ============================================================================= -->
+	<!-- Libraries path -->
+	<!-- ============================================================================= -->
+	<property name="saxon.lib.dir" value="${folder.home}/lib/SaxonHE9-7-0-10J" />
+	<property name="fop.home" value="${folder.home}/lib/fop-2.1" />
+
+* for the property `docbook.xsl.dir`: set it to the directory under `stylesheets` folder which contains the docbook. If there is no subdirectory `fo`, all the subdirectories from `stylesheets` to `fo` directory shall be added.
+* for the property `saxon.lib.dir` : set it to the directory under `lib` folder which contain Saxon. If there is no subdirectories `doc` and `notices`, all the subdirectories from `bin` to these directories shall be added.
+* for the property `fop.home` : set it to the directory under `lib` folder which contain fop. If there is no subdirectory `build`, all the subdirectories from `bin` to `build` directory shall be added.
+
+### Customization for execution
+
+following lines from the begin of `ant.properties.xml` file may need to be updated for execution:
+
+	<!-- ============================================================================= -->
+	<!-- Main parameters -->
+	<!-- ============================================================================= -->
+	<property name ="project.list" value="STD,CNE" />
+	<property name="file.handbookPDF_name" value="handbook_Merged_Edition" /> <!-- Final name of the handbook, without extension .pdf -->
+	<property name="file.subtitle_edition" value="Merged Edition" /> <!-- Subtitle of PDF to indicate Standard Edition or Custom Edition Information -->
+
+* the property `project.list` shall contain all handbooks directories that will be taken for the PDF creation. The handbooks are separated by a coma.
+* the property `file.handbookPDF_name` is the file name of final PDF handbook.
+* the property `file.subtitle_edition` contains the subtitle which will appear as subtitle on first page (just under the title **DESIGN AND VHDL HANDBOOK FOR VLSI DEVELOPMENT**
