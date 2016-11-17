@@ -16,4 +16,8 @@
 
 ![Image not found](https://github.com/VHDLTool/VHDL_Handbook_Toolchain/wiki/resources/eclipsefirstcontent.jpg)
 
-3- After this step
+3- After this step the tools shall be installed
+
+
+
+Before running the application, you may need to [customize](customize) it
