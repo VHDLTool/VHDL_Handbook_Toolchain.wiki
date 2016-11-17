@@ -1,11 +1,18 @@
 1. First, you need to download all [dependencies](dependencies).
 1. Then, on eclipse, import the [handbook toolchain structure](https://github.com/VHDLTool/VHDL_Handbook_Toolchain):
+
 * Click on File / Open
 
  ![Image not found](https://github.com/VHDLTool/VHDL_Handbook_Toolchain/wiki/resources/menueclipseopenfromfilesystem.jpg)
 
+* Select the handbook toolchain directory
+
 ![Image not found](https://github.com/VHDLTool/VHDL_Handbook_Toolchain/wiki/resources/openprojectfromdirectory.jpg)
 
-* 
+* Click on Finish button
 
-After this step
+* Eclipse content shall be as in following image:
+
+![Image not found](https://github.com/VHDLTool/VHDL_Handbook_Toolchain/wiki/resources/eclipsefirstcontent.jpg)
+
+1. After this step
