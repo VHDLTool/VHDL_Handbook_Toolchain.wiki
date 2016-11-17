@@ -20,13 +20,26 @@
 
 3-1- Saxon installation
 
+Just drag the saxon directory from an explorer and drop it in eclipse on the `lib` folder.
+
+Eclipse, then will ask if you want to copy or to link. Choose your favorite option and click on OK button.
+
 3-2- Fop installation
 
-3-3- Docbbok installation
+Just drag the fop directory from an explorer and drop it in eclipse on the `lib` folder.
+
+Eclipse, then will ask if you want to copy or to link. Choose your favorite option and click on OK button.
+
+3-3- Docbook installation
+
+Just drag the fop directory from an explorer and drop it in eclipse on the `stylesheets` folder.
+
+Eclipse, then will ask if you want to copy or to link. Choose your favorite option and click on OK button.
 
 4- Now, we need to put the handbook sources on the project
 
+Just drag all the VHDL rules directories you need from an explorer and drop them in eclipse on the `src_handbook` folder.
 
-
+Eclipse, then will ask if you want to copy or to link. Choose your favorite option and click on OK button.
 
 _Before running the application, you may need to [customize](customization) it_
