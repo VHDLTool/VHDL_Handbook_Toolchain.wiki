@@ -2,7 +2,7 @@
 
 2- Then, on eclipse, import the [handbook toolchain structure](https://github.com/VHDLTool/VHDL_Handbook_Toolchain):
 
-* Click on File / Open
+* Click on File / Open Projects from File System...
 
  ![Image not found](https://github.com/VHDLTool/VHDL_Handbook_Toolchain/wiki/resources/menueclipseopenfromfilesystem.jpg)
 
