@@ -1,1 +1,0 @@
-The handbook execution can be called with parameter.

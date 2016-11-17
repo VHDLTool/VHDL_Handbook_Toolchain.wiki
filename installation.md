@@ -34,7 +34,11 @@ Eclipse, then will ask if you want to copy or to link. Choose your favorite opti
 
 Just drag the fop directory from an explorer and drop it in eclipse on the `stylesheets` folder.
 
+Be carreful: the handbook directory shall contain directly the subdirectory `fo` (no intermediate folders).
+
 Eclipse, then will ask if you want to copy or to link. Choose your favorite option and click on OK button.
+
+On eclipse rename this folder as `docbook` (when the folder is selected, to rename it, just press <F2> key).
 
 4- Now, we need to put the handbook sources on the project
 
