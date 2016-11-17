@@ -1,5 +1,5 @@
-1. First, you need to download all [dependencies](dependencies).
-1. Then, on eclipse, import the [handbook toolchain structure](https://github.com/VHDLTool/VHDL_Handbook_Toolchain):
+### First, you need to download all [dependencies](dependencies).
+### Then, on eclipse, import the [handbook toolchain structure](https://github.com/VHDLTool/VHDL_Handbook_Toolchain):
 
 * Click on File / Open
 
@@ -15,4 +15,4 @@
 
 ![Image not found](https://github.com/VHDLTool/VHDL_Handbook_Toolchain/wiki/resources/eclipsefirstcontent.jpg)
 
-1. After this step
+### After this step
