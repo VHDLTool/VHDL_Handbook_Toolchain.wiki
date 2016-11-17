@@ -31,4 +31,4 @@ following lines from the begin of `ant.properties.xml` file may need to be updat
 
 * the property `project.list` shall contain all handbooks directories that will be taken for the PDF creation. The handbooks are separated by a coma.
 * the property `file.handbookPDF_name` is the file name of final PDF handbook.
-* the property `file.subtitle_edition` contains the subtitle which will appear as subtitle on first page (just under the title **DESIGN AND VHDL HANDBOOK FOR VLSI DEVELOPMENT**
+* the property `file.subtitle_edition` contains the subtitle which will appear as subtitle on first page (just under the title **DESIGN AND VHDL HANDBOOK FOR VLSI DEVELOPMENT**).
