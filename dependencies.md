@@ -10,13 +10,13 @@ The eclipse version used for this release is: **Neon.1a Release (4.6.1)**
 
 The version used for this release is: **SaxonHE9-7-0-10J**. 
 
-_Note: The release - SaxonHE9-7-0-6J can't be used because of a bug fixed on SaxonHE9-7-0-7J _
+_Note: The release - SaxonHE9-7-0-6J can't be used because of a bug fixed on SaxonHE9-7-0-7J_
 
 * [Apache FOP](https://xmlgraphics.apache.org/fop/)
 
 The version used for this release is: **fop-2.1**
 
-* [Docbook XSL NS Stylesheets](http://sourceforge.net/projects/docbook/files/docbook-xsl/) 
+* [Docbook XSL NS Stylesheets](https://sourceforge.net/projects/docbook/files/docbook-xsl-ns/) 
 
 The version used for this release is **docbook-xsl-ns-1.79.1**
 
