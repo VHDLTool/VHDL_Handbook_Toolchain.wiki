@@ -1,0 +1,1 @@
+The customizations are done with `ant.properties.xml` file
