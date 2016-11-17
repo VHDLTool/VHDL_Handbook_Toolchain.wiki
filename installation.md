@@ -42,7 +42,7 @@ Just drag all the VHDL rules directories you need from an explorer and drop them
 
 Eclipse, then will ask if you want to copy or to link. Choose your favorite option and click on OK button.
 
-**After this installation you should have following content in eclipse:**
+**After this installation you should have following content in eclipse (except for handbooks):**
 
 ![Image not found](https://github.com/VHDLTool/VHDL_Handbook_Toolchain/wiki/resources/finaleclipsecontent.jpg)
 
