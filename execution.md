@@ -27,7 +27,7 @@ The execution of this toolchain can be done in eclipse or directly with ant tool
 	
 ### Running with ant
 
-To do this, **ant **shall be installed, not the ant plugin used by eclipse.
+To do this, **ant** shall be installed, not the ant plugin used by eclipse.
 
 On command line, in the project directory (folder where `build.xml` is) at the prompt, execute:
 
