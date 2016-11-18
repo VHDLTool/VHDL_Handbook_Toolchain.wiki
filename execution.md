@@ -1,4 +1,4 @@
-The execution of this toolchain can be done in eclipse or directly with ant tool (not tested).
+The execution of this toolchain can be done in eclipse or directly with ant tool.
 
 ### Running on eclipse
 
@@ -25,12 +25,12 @@ The execution of this toolchain can be done in eclipse or directly with ant tool
 	
 	The new created handbook is on `output` folder
 	
-### Running with ant (not tested)
+### Running with ant
+
+To do this, **ant **shall be installed, not the ant plugin used by eclipse.
 
 On command line, in the project directory (folder where `build.xml` is) at the prompt, execute:
 
 `ant build-docbook`
-
-When the buid has ended check the result by refreshing the project root (**F5** key or right click / Refresh on project root).
 
 The new created handbook is on `output` folder
