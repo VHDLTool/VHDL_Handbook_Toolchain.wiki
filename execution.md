@@ -21,13 +21,13 @@ The execution of this toolchain can be done in eclipse or directly with ant tool
 	
 	Right click on `build.xml` file (under project root) and select Run As / 1 Ant Build
 
-	When the buid has ended check the result by refreshing the project root (**F5** key or right click / Refresh on project root).
+	When the build has ended check the result by refreshing the project root (**F5** key or right click / Refresh on project root).
 	
 	The new created handbook is on `output` folder
 	
 ### Running with ant (not tested)
 
-On command line, in the project directory (folder where build.xml is) at the prompt, execute:
+On command line, in the project directory (folder where `build.xml` is) at the prompt, execute:
 
 `ant build-docbook`
 
