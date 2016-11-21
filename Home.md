@@ -10,7 +10,8 @@ This toolchain is used for xml rules file conversion into PDF file including ima
 
 ***
 
-Implementation details
+### Miscellaneous
 
 * Toolchain [Project structure](structure)
 * [Properties description](properties description)
+* Using [LibreOffice stylesheets](LibreOffice stylesheets)
