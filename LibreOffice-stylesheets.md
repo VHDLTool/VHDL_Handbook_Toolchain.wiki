@@ -44,9 +44,9 @@ These filters don't need XSLT 2.0 processor, then, the check box can be left unc
 
 ## Open and save handbook
 
-When opening a file, on calc, select, on file type, the *handbook (*.xml)* (name given the filter file type field) in choice and then choose the file.
+When opening a file, on calc, select, on file type, the `handbook (*.xml)` (name given the filter file type field) in choice and then choose the file.
 
-When saving the file, select  this *handbook (*.xml)* type.
+When saving the file, select  this `handbook (*.xml)` type.
 
 ## License
 
