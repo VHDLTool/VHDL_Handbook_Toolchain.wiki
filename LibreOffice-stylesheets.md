@@ -1,6 +1,6 @@
-## LibreOffice setting to use the stylsheets:
+LibreOffice can be downloaded [here](https://fr.libreoffice.org/download/libreoffice-stable/). For testing the stylesheets, version 5.2.2.2 was used.
 
-To use these files:
+### Install stylesheets
 
 - Open LibreOffice Calc,
 
@@ -49,7 +49,5 @@ When opening a file, on calc, select, on file type, the `handbook (*.xml)` (name
 When saving the file, select  this `handbook (*.xml)` type.
 
 ## License
-
-LibreOffice can be downloaded [here](https://fr.libreoffice.org/download/libreoffice-stable/). For testing the stylesheets, version 5.2.2.2 was used.
 
 The handbook is published under the GNU GPLv3 license, available in the LICENSE file.
