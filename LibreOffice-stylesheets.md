@@ -1,3 +1,11 @@
+Style sheets are delivered in order to read xml files from LibreOffice calc. The xml files are: 
+* xml handbook,
+* rules logs,
+* tools logs
+* synthesis
+
+Each style sheet is made for one kind of xml file, it can't be used to open other xml files.
+
 LibreOffice can be downloaded [here](https://fr.libreoffice.org/download/libreoffice-stable/). For testing the stylesheets, version 5.2.2.2 was used.
 
 ### Install stylesheets
