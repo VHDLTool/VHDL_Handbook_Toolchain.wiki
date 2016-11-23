@@ -47,6 +47,8 @@ Following window should, then, be displayed:
   + Choose the XSLT for export: The `LibreOfficeExport.xsl` file in this deliver for the handbook.
   
   + Choose the XSLT for import: The `ImportLibreOffice.xsl` file in this deliver.
+
+  + If a template is delivered, set it in the Template for import field.
   
 These filters don't need XSLT 2.0 processor, then, the check box can be left unchecked.
 
