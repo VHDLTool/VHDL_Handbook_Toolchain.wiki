@@ -58,6 +58,8 @@ When opening a file, on calc, select, on file type, the `handbook (*.xml)` (name
 
 When saving the file, select  this `handbook (*.xml)` type.
 
+Note: **_The saved handbook doesn't keep the comments from the original docbook._**
+
 ## License
 
 The handbook is published under the GNU GPLv3 license, available in the LICENSE file.
