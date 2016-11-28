@@ -31,6 +31,11 @@ following lines from the begin of `ant.properties.xml` file may need to be updat
 	<property name="file.handbookPDF_name" value="handbook_Merged_Edition" /> <!-- Final name of the handbook, without extension .pdf -->
 	<property name="file.subtitle_edition" value="Merged Edition" /> <!-- Subtitle of PDF to indicate Standard Edition or Custom Edition Information -->
 
-* the property `project.list` shall contain all handbooks directories that will be taken for the PDF creation. The handbooks are separated by a coma.
+* the property `project.list` shall contain all handbooks directories that will be taken for the PDF creation. The handbooks are separated by a coma. 
+
+Note: **In case of duplicate filenames (case of `handbook.xsd`), the files of the first project are taken.**
+
+For the default list: "STD,CNE", the used xsd file is the STD one.
+
 * the property `file.handbookPDF_name` is the file name of final PDF handbook.
 * the property `file.subtitle_edition` contains the subtitle which will appear as subtitle on first page (just under the title **DESIGN AND VHDL HANDBOOK FOR VLSI DEVELOPMENT**).
