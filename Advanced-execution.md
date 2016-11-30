@@ -17,3 +17,17 @@ To do this:
 * Click on Run button
 	
 On logs, a line `==> Using fileName.xml` shall be displayed to confirm that the properties are taken from this new file.
+
+
+On each ant script, a specific configuration file can be set in argument with following properties:
+
+| Script                        | Property for specific parameter file |
+|-------------------------------|--------------------------------------|
+| build.merge.xml               | -DMergePropertiesFile                |
+| build.convert2docbook.xml     | -DConvPropertiesFile                 |
+| build.docbook.xml             | -DDocbookPropertiesFile              |
+| build.fop.xml                 | -DFopPropertiesFile                  |
+| build.sorting.xml             | -DSortPropertiesFile                 |
+
+These properties must preceed a property file name.
+
