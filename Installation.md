@@ -32,7 +32,7 @@ Eclipse, then will ask if you want to copy or to link. Choose your favorite opti
 
 3-3- Docbook installation
 
-Just drag the fop directory from an explorer and drop it in eclipse on the `stylesheets` folder.
+Just drag the docbook directory from an explorer and drop it in eclipse on the `stylesheets` folder.
 
 Be carreful: the handbook directory shall contain directly the subdirectory `fo` (no intermediate folders).
 
