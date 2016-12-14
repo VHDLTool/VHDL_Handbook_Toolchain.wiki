@@ -7,6 +7,7 @@ This toolchain is used for xml rules file conversion into PDF file including ima
 * [Customizations](customization)
 * How to [execute the toolchain](execution)
 * [Advanced](advanced execution) usage
+* Switch from single edition to [Merged edition](merged edition)
 
 ***
 
