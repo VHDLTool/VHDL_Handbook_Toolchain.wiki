@@ -3,13 +3,10 @@ The customizations are done with `ant.properties.xml` file
 ### Post installation customization
 
 following lines from the end of `ant.properties.xml` file may need to be updated after installation:
-
- 	<!-- docbook stylesheet -->
-	<property name="docbook.xsl.dir" value="${folder.stylesheet}/docbook" /> <!--String containing the list of project to use for the PDF.
-	                                                      Projects are separated by a coma (no space)
-														  Each project is a subfolder of src_handbook folder (set ind property "folder.src") -->
+       
+	<!-- docbook stylesheet -->
+	<property name="docbook.xsl.dir" value="${folder.stylesheet}/docbook" />
 	<property name="fo.stylesheet" value="${docbook.xsl.dir}/fo/docbook.xsl" /> <!-- FO stylesheet for docbook -->
-
 	<!-- ============================================================================= -->
 	<!-- Libraries path -->
 	<!-- ============================================================================= -->
