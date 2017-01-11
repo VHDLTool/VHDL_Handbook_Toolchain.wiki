@@ -21,12 +21,17 @@ following lines from the end of `ant.properties.xml` file may need to be updated
 
 following lines from the begin of `ant.properties.xml` file may need to be updated for execution:
 
-	<!-- ============================================================================= -->
+<!-- ============================================================================= -->
 	<!-- Main parameters -->
 	<!-- ============================================================================= -->
-	<property name ="project.list" value="STD,CNE" />
-	<property name="file.handbookPDF_name" value="handbook_Merged_Edition" /> <!-- Final name of the handbook, without extension .pdf -->
-	<property name="file.subtitle_edition" value="Merged Edition" /> <!-- Subtitle of PDF to indicate Standard Edition or Custom Edition Information -->
+	
+	<!-- List of projects: The first project has prioriy for XSD file (and other duplicate filenames) -->
+	<property name ="project.list" value="STD" /> <!--String containing the list of project to use for the PDF.
+	                                                      Projects are separated by a coma (no space) (for example value="STD,CNE" )
+														  Each project is a subfolder of src_handbook folder (set ind property "folder.src") -->
+														  
+	<property name="file.handbookPDF_name" value="handbook_STD_Edition" /> <!-- Final name of the handbook, without extension .pdf -->
+	<property name="file.subtitle_edition" value="Standard Edition" /> <!-- Subtitle of PDF to indicate Standard Edition or Custom Edition Information -->
 
 * the property `project.list` shall contain all handbooks directories that will be taken for the PDF creation. The handbooks are separated by a coma. 
 
@@ -35,4 +40,4 @@ Note: **In case of duplicate filenames (case of `handbook.xsd`), the files of th
 For the default list: "STD,CNE", the used xsd file is the STD one.
 
 * the property `file.handbookPDF_name` is the file name of final PDF handbook.
-* the property `file.subtitle_edition` contains the subtitle which will appear as subtitle on first page (just under the title **DESIGN AND VHDL HANDBOOK FOR VLSI DEVELOPMENT**).
+* the property `file.subtitle_edition` contains the subtitle which will appear as subtitle on first page of the created PDF (just under the title **DESIGN AND VHDL HANDBOOK FOR VLSI DEVELOPMENT**).
