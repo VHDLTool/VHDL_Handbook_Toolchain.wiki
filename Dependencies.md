@@ -8,7 +8,7 @@ The eclipse version used for this release is: **Neon.1a Release (4.6.1)**
 
 * [The Saxon XSLT and XQuery processor](http://saxon.sourceforge.net/)
 
-The version used for this release is: **SaxonHE9-7-0-10J**. 
+The version used for this release is: **SaxonHE9-7-0-10J**. The java release can be found at https://sourceforge.net/projects/saxon/files/ .
 
 _Note: The release - SaxonHE9-7-0-6J can't be used because of a bug fixed on SaxonHE9-7-0-7J_
 
