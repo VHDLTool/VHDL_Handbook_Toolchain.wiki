@@ -32,6 +32,8 @@ following lines from the begin of `ant.properties.xml` file may need to be updat
 														  
 	<property name="file.handbookPDF_name" value="handbook_STD_Edition" /> <!-- Final name of the handbook, without extension .pdf -->
 	<property name="file.subtitle_edition" value="Standard Edition" /> <!-- Subtitle of PDF to indicate Standard Edition or Custom Edition Information -->
+	<property name="pdf.enable.sonarqube" value="true" />  <!-- This parameter enable or disable the export sonarqube part in the pdf -->
+
 
 * the property `project.list` shall contain all handbooks directories that will be taken for the PDF creation. The handbooks are separated by a coma. 
 
