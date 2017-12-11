@@ -21,5 +21,5 @@ The version used for this release is: **fop-2.1**
 The version used for this release is **docbook-xsl-ns-1.79.1**
 
 * [VHDL Rules] which come as a git submodule included:
-   * [here] (https://github.com/VHDLTool/VHDL_Handbook_STD) for the standard rules 
+   * [here](https://github.com/VHDLTool/VHDL_Handbook_STD) for the standard rules 
    * and [here](https://github.com/VHDLTool/VHDL_Handbook_CNE) for the CNES rules.
