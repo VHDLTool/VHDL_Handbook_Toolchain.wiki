@@ -31,5 +31,10 @@ An easier way to install the toolchain is to import directly the github reposito
 
 <img src="https://github.com/VHDLTool/VHDL_Handbook_Toolchain/wiki/resources/destination.jpg" width="500" >
 
+* validate as import general project
+
+<img src="https://github.com/VHDLTool/VHDL_Handbook_Toolchain/wiki/resources/importgen..jpg" width="500" >
+
+* seleck finish
 
 You are know ready to create your own handbook by [customizing](Customization) it or [executing](Execution) it
