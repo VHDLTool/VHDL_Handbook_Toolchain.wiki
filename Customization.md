@@ -43,3 +43,4 @@ For the default list: "STD,CNE", the used xsd file is the STD one.
 
 * the property `file.handbookPDF_name` is the file name of final PDF handbook.
 * the property `file.subtitle_edition` contains the subtitle which will appear as subtitle on first page of the created PDF (just under the title **DESIGN AND VHDL HANDBOOK FOR VLSI DEVELOPMENT**).
+* the property `file.enable.sonarqube` displays (or not) in the PDF the table including sonarqube information. 
