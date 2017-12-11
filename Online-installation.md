@@ -1,4 +1,3 @@
-# online Installation
 An easier way to install the toolchain is to import directly the github repository. Everything dependencies is downloaded automatically as a sub module.
 
 1. First, you need to download   Git integration for Eclipse (EGit)
